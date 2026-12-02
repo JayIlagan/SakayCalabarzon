@@ -5,37 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="ITC Group 4">
     <link href="https://fonts.cdnfonts.com/css/bernoru" rel="stylesheet">
-    <link href="https://fontlibrary.org//face/glacial-indifference" rel="stylesheet">
-    <title>Sakay Calabarzon</title>
+    <link href="https://fonts.cdnfonts.com/css/glacial-indifference" rel="stylesheet">
+    <title>Sakay Calabarzon | Home</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <header>
-        <img class="logo" src="images/Sakay_Calabarzon-Logo.png" alt="Sakay Calabarzon logo">
-        <hr>
-        <nav class="nav-links">
+        <a class="logo-link" href="index.html">
+            <img class="logo" src="images/Sakay_Calabarzon-Logo.png" alt="Sakay Calabarzon logo">
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
             <ul class="nav-lists">
-                <li><a class="nav-li"href="index.html" style="text-decoration: none">Home</a></li>
-                <li><a class="nav-li"href="FAQ.html" style="text-decoration: none">FAQ</a></li>
-                <li><a class="nav-li"href="About.html" style="text-decoration: none">About</a></li>
-                <li><a class="nav-a"href="RouteMap.html" style="text-decoration: none">View Route Map</a></li>
+                <li><a class="nav-li active" href="index.html">Home</a></li>
+                <li><a class="nav-li" href="transportguide.html">Transport Guide</a></li>
+                <li><a class="nav-li" href="FAQ.html">FAQ</a></li>
+                <li><a class="nav-li" href="About.html">About</a></li>
+                <li><a class="nav-a" href="RouteMap.html">View Route Map</a></li>
             </ul>
         </nav>
     </header>
 
-    <div class="MainContent">
-        <img class="logo2x2" src="images/Sakay_Calabarzon_Logo-2x2.png" alt="Sakay Calabarzon logo 2x2">
-        <article class="content">
-            <h1 class="Title">Your CALABARZON Commuting Guide.</h1>
-            <p class ="Subtitle"> Travel within Region 4A with confidence. Get <br> accurate routes, fares, and terminal information.</p>
-        </article>
+    <main>
+        <section class="MainContent">
+            <img class="logo2x2" src="images/Sakay_Calabarzon_Logo-2x2.png" alt="Sakay Calabarzon emblem">
+            <article class="content">
+                <h1 class="Title">Your CALABARZON Commuting Guide.</h1>
+                <p class="Subtitle">Travel within Region 4A with confidence. Get accurate public transport routes, estimated fares, and terminal information across Cavite, Laguna, Batangas, Rizal, and Quezon.</p>
+            </article>
 
-        <div class="get-started">
-            <a class="GetStarted" href="RouteMap.html" >Get Started</a>
-        </div>
-    </div>
+            <div class="get-started">
+                <a class="GetStarted" href="RouteMap.html">Explore Route Map</a>
+                <a class="GetStarted-outline" href="transportguide.html">Transport &amp; Fare Guide</a>
+            </div>
+        </section>
 
-    <p class="footer-text">&copy; 2026 Sakay Calabarzon. All rights reserved.</p>
+        <section class="home-highlights">
+            <div class="highlights-heading">
+                <span class="highlights-label">WHAT WE OFFER</span>
+                <h2>Plan Your Daily Commute</h2>
+                <p>Everything you need to navigate public transportation in Region 4A.</p>
+            </div>
 
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <img class="highlight-icon" src="images/from-to.png" alt="Origin and destination route icon">
+                    <h3>Interactive Route Map</h3>
+                    <p>Preview sample corridors across CALABARZON, view suggested vehicle transfers, and estimate travel duration.</p>
+                    <a class="highlight-link" href="RouteMap.html">Open Route Map &rarr;</a>
+                </div>
+
+                <div class="highlight-card">
+                    <img class="highlight-icon" src="images/transport-guide.png" alt="Transport guide icon">
+                    <h3>Transport &amp; Fare Matrix</h3>
+                    <p>Compare jeepneys, buses, UV Express vans, and tricycles, and check regular and discounted fare rates.</p>
+                    <a class="highlight-link" href="transportguide.html">View Transport Guide &rarr;</a>
+                </div>
+
+                <div class="highlight-card">
+                    <img class="highlight-icon" src="images/bus-icon.png" alt="Public bus icon">
+                    <h3>Commuter FAQ &amp; Discounts</h3>
+                    <p>Learn how fares are computed, who qualifies for the 20% discount, and where our transit data comes from.</p>
+                    <a class="highlight-link" href="FAQ.html">Read FAQ &rarr;</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-text">&copy; 2026 Sakay Calabarzon. All rights reserved. | CC 100 Final Project</p>
+        <p class="footer-disclaimer">Fares and travel times are estimates based on LTFRB, DOTr, and LGU guidelines. Always confirm exact fares with the driver or conductor.</p>
+        <p class="footer-links">
+            <a href="About.html#contact">Contact &amp; Submit a Route</a> |
+            <a href="About.html#credits">Acknowledgements &amp; Credits</a>
+        </p>
+    </footer>
 </body>
+</html>

@@ -8,21 +8,24 @@
     <link href="https://fonts.cdnfonts.com/css/bernoru" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/glacial-indifference" rel="stylesheet">
 
-    <title>Route Map - Sakay Calabarzon</title>
+    <title>Route Map | Sakay Calabarzon</title>
 
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
     <link rel="stylesheet" href="css/routemap.css">
 </head>
 
 <body>
-    <div id="map"></div>
+    <div id="map" aria-label="CALABARZON Regional Map"></div>
 
     <div class="panel">
-
         <header class="top-bar">
             <a href="index.html"><img class="logo-s" src="images/logo-s.png" alt="Sakay Calabarzon Logo"></a>
-            <a class="top-link" href="FAQ.html">FAQ</a> <!-- palagyan ng faq.html na ginawa nila-->
-            <a class="top-link" href="About.html">About</a> <!-- palagyan ng about.html na ginawa nila-->
+            <nav class="top-nav" aria-label="Route map navigation">
+                <a class="top-link" href="index.html">Home</a>
+                <a class="top-link" href="transportguide.html">Guide</a>
+                <a class="top-link" href="FAQ.html">FAQ</a>
+                <a class="top-link" href="About.html">About</a>
+            </nav>
         </header>
 
         <div class="trip-box">
@@ -30,58 +33,70 @@
                 <div class="from-to-row">
                     <img class="small-icon" src="images/from-to.png" alt="From and to icon">
                     <div>
-                        <p class="trip-text">From: Batangas City</p>
-                        <p class="trip-text">To: Calamba City, Laguna</p>
+                        <p class="trip-text"><strong>From:</strong> Batangas City Grand Terminal</p>
+                        <p class="trip-text"><strong>To:</strong> Crossing Calamba, Laguna</p>
                     </div>
                 </div>
                 <div class="type-row">
-                    <img class="small-icon" src="images/car.png" alt="Car icon">
-                    <p class="trip-text">What's your transport type?</p>
+                    <img class="small-icon" src="images/car.png" alt="Transport type icon">
+                    <p class="trip-text">Sample Corridor: Tricycle + Air-Con Bus</p>
                 </div>
             </div>
-            <a href="transportguide.html"><img class="guide-card" src="images/transport-guide.png" alt="Transport guide logo"></a>
+            <a href="transportguide.html" title="Open Transport &amp; Fare Guide">
+                <img class="guide-card" src="images/transport-guide.png" alt="Open Transport Guide">
+            </a>
         </div>
 
         <div class="result-card">
+            <p class="result-label">Featured Corridor Estimate</p>
             <div class="result-top">
                 <div class="mode-icons">
                     <div class="mode">
                         <img class="mode-pic" src="images/tricycle-icon.png" alt="Tricycle">
+                        <span>Tricycle</span>
                     </div>
                     <div class="mode">
                         <img class="mode-pic" src="images/bus-icon.png" alt="Bus">
+                        <span>Air-Con Bus</span>
                     </div>
                 </div>
                 <div class="price-box">
-                    <p class="price">P 1,000</p>
-                    <p class="walk">1 hour walk</p>
+                    <p class="price">&#8369;125 &ndash; &#8369;150</p>
+                    <p class="walk">10 mins transfer walk</p>
                 </div>
             </div>
 
-            <div class="bar-track">
+            <div class="bar-track" aria-hidden="true">
                 <div class="bar-fill"></div>
                 <div class="dot dot1"></div>
                 <div class="dot dot2"></div>
                 <div class="bar-end"></div>
             </div>
-            <p class="total-time">1 hrs 24 mins</p>
+            <p class="total-time">Estimated Total Travel Time: 1 hr 20 mins</p>
+        </div>
+
+        <div class="corridor-summary">
+            <h2>Covered Priority Corridors</h2>
+            <ul>
+                <li><strong>Batangas &harr; Calamba (STAR Tollway):</strong> Provincial Bus / Modern Jeepney</li>
+                <li><strong>Dasmari&ntilde;as &harr; PITX / Alabang:</strong> City Bus / UV Express</li>
+                <li><strong>Antipolo &amp; Lucena Links:</strong> Provincial Bus / Jeepney</li>
+            </ul>
+            <a class="fare-link" href="transportguide.html#fare-matrix">View Full Fare Matrix &rarr;</a>
         </div>
 
         <div class="bottom-note">
-            <p>Those are all the routes! If you think there's an alternative:</p>
-            <a class="new-route-btn" href="#">Submit a New route</a>
+            <p>Know an alternative route or updated terminal fare?</p>
+            <a class="new-route-btn" href="About.html#contact">Submit a New Route</a>
         </div>
 
+        <footer class="panel-footer">
+            <strong>&copy; 2026 Sakay CALABARZON | CC 100 Final Project</strong>
+            <p>Always confirm exact fares with the driver, conductor, or LTFRB. Map data &copy; OpenStreetMap contributors.</p>
+            <p><a href="About.html#credits">Acknowledgements &amp; Credits</a></p>
+        </footer>
     </div>
 
-    <footer>
-        <div class="footer-logo">SAKAY CALABARZON</div>
-        <p>Making every commute a little easier.</p>
-        <div class="footer-line"></div>
-        <small>© 2026 Sakay CALABARZON | CC 100 Final Project</small>
-    </footer>
-
-    <!-- leaflet.js muna bago map.js, kasi hahanapin ng map.js yung L -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="map.js"></script>
 </body>

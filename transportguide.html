@@ -4,21 +4,268 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="author" content="ITC Group 4">
-
     <link href="https://fonts.cdnfonts.com/css/bernoru" rel="stylesheet">
-    <link href="https://fontlibrary.org//face/glacial-indifference" rel="stylesheet">
-
-    <title>Transport Guide - Sakay Calabarzon</title>
-
+    <link href="https://fonts.cdnfonts.com/css/glacial-indifference" rel="stylesheet">
+    <title>Transport Guide &amp; Fares | Sakay Calabarzon</title>
     <link rel="stylesheet" href="css/transportguide.css">
 </head>
 
 <body>
-    <div class="rick-page">
-        <h1 class="rick-title">Transport Guide</h1>
-        <img class="rick-gif" src="images/Rick Astley.gif" alt="Rick Astley dancing">
-        <p class="rick-text">Rick Astley says hi</p>
-        <a class="back-link" href="RouteMap.html">Back to the route map</a>
-    </div>
+    <header>
+        <a class="logo-link" href="index.html">
+            <img class="logo" src="images/Sakay_Calabarzon-Logo.png" alt="Sakay Calabarzon logo">
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <ul class="nav-lists">
+                <li><a class="nav-li" href="index.html">Home</a></li>
+                <li><a class="nav-li active" href="transportguide.html">Transport Guide</a></li>
+                <li><a class="nav-li" href="FAQ.html">FAQ</a></li>
+                <li><a class="nav-li" href="About.html">About</a></li>
+                <li><a class="nav-a" href="RouteMap.html">View Route Map</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO BANNER -->
+        <section class="guide-hero">
+            <div class="guide-hero-text">
+                <span class="section-label">PUBLIC TRANSPORTATION GUIDE</span>
+                <h1>Navigating <span>CALABARZON</span> Transit</h1>
+                <p>
+                    Explore the common public utility vehicles across Region 4A, our three priority
+                    inter-provincial corridors, and standard fare matrices to help you plan every commute
+                    from Cavite and Laguna to Batangas, Rizal, and Quezon.
+                </p>
+                <div class="hero-actions">
+                    <a class="hero-btn-primary" href="#fare-matrix">View Fare Matrix</a>
+                    <a class="hero-btn-secondary" href="RouteMap.html">Open Route Map</a>
+                </div>
+            </div>
+            <div class="guide-hero-badge">
+                <img src="images/transport-guide.png" alt="Sakay Calabarzon Transport Guide emblem">
+            </div>
+        </section>
+
+        <!-- PUBLIC TRANSPORT MODES -->
+        <section class="guide-section" id="vehicles">
+            <div class="section-heading">
+                <span class="section-label">VEHICLE TYPES</span>
+                <h2>Common Rides in <span>Region 4A</span></h2>
+                <p>Know which public utility vehicle fits your distance, budget, and comfort level.</p>
+            </div>
+
+            <div class="modes-grid">
+                <article class="mode-card">
+                    <img class="mode-card-icon" src="images/bus-icon.png" alt="Public bus icon">
+                    <div>
+                        <h3>Provincial, City &amp; P2P Buses</h3>
+                        <p>Best for long-distance travel between CALABARZON cities and Metro Manila terminals along STAR Tollway, SLEX, and CAVITEX.</p>
+                        <ul>
+                            <li><strong>Ordinary / Air-Con Buses:</strong> Serve major highways and provincial terminals with multiple stops.</li>
+                            <li><strong>P2P (Point-to-Point) Buses:</strong> Express trips from hubs like Calamba, Nuvali, or Dasmariñas straight to Makati or PITX.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="mode-card">
+                    <img class="mode-card-icon" src="images/from-to.png" alt="Jeepney route icon">
+                    <div>
+                        <h3>Traditional &amp; Modern Jeepneys</h3>
+                        <p>The backbone of inter-town and city commuting across Batangas, Laguna, Cavite, Rizal, and Quezon.</p>
+                        <ul>
+                            <li><strong>Traditional Jeepney:</strong> Open-air side benches with the lowest base fare for short to medium trips.</li>
+                            <li><strong>Modern Jeepney:</strong> Air-conditioned minibus with forward-facing seats, higher headroom, and cashless options.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="mode-card">
+                    <img class="mode-card-icon" src="images/car.png" alt="UV Express van icon">
+                    <div>
+                        <h3>UV Express Vans</h3>
+                        <p>Air-conditioned commuter vans running point-to-point or limited-stop routes from town centers and subdivisions to major malls and CBDs.</p>
+                        <ul>
+                            <li><strong>Departure Style:</strong> Typically leaves terminals once seats are full.</li>
+                            <li><strong>Fare Type:</strong> Fixed flat-rate or zone-based fare posted inside the terminal.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="mode-card">
+                    <img class="mode-card-icon" src="images/tricycle-icon.png" alt="Tricycle icon">
+                    <div>
+                        <h3>Tricycles (TODA)</h3>
+                        <p>Last-mile neighborhood transport connecting barangays, campuses, and subdivisions to highway stops and bus terminals.</p>
+                        <ul>
+                            <li><strong>Regular Shared Ride:</strong> Charged per passenger along fixed TODA zones.</li>
+                            <li><strong>Special Trip:</strong> Hired privately for direct door-to-door drop-offs at higher LGU-regulated rates.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PRIORITY CORRIDORS -->
+        <section class="guide-section alt-bg" id="corridors">
+            <div class="section-heading">
+                <span class="section-label">PRIORITY CORRIDORS</span>
+                <h2>Three Busy <span>CALABARZON Corridors</span></h2>
+                <p>Our guide launches with three high-traffic commuter routes linking schools, workplaces, and regional terminals.</p>
+            </div>
+
+            <div class="corridors-grid">
+                <article class="corridor-card">
+                    <span class="corridor-tag">CORRIDOR 01 &bull; BATANGAS &ndash; LAGUNA</span>
+                    <h3>Batangas City &harr; Lipa &harr; Calamba</h3>
+                    <p>Serves university students and daily workers traveling along STAR Tollway and Manila South Road.</p>
+                    <ul>
+                        <li><strong>Key Hubs:</strong> Batangas City Grand Terminal, SM City Lipa Terminal, Crossing Calamba.</li>
+                        <li><strong>Main Rides:</strong> Provincial Air-Con Bus, Modern Jeepney, UV Express.</li>
+                        <li><strong>Est. Travel Time:</strong> 1 hr 15 mins to 1 hr 45 mins (Batangas City to Calamba).</li>
+                    </ul>
+                </article>
+
+                <article class="corridor-card">
+                    <span class="corridor-tag">CORRIDOR 02 &bull; CAVITE &ndash; METRO MANILA</span>
+                    <h3>Dasmari&ntilde;as &harr; Bacoor &harr; PITX / Alabang</h3>
+                    <p>Connects central and northern Cavite via Emilio Aguinaldo Highway, Daang Hari, and CAVITEX.</p>
+                    <ul>
+                        <li><strong>Key Hubs:</strong> Pala-Pala (Dasmari&ntilde;as), Starmall/VTX Alabang, Para&ntilde;aque Integrated Terminal Exchange (PITX).</li>
+                        <li><strong>Main Rides:</strong> City Bus, Modern Jeepney, UV Express.</li>
+                        <li><strong>Est. Travel Time:</strong> 45 mins to 1 hr 30 mins depending on rush-hour traffic.</li>
+                    </ul>
+                </article>
+
+                <article class="corridor-card">
+                    <span class="corridor-tag">CORRIDOR 03 &bull; RIZAL &amp; QUEZON LINKS</span>
+                    <h3>Antipolo / Lucena &harr; Regional Terminals</h3>
+                    <p>Covers eastern Rizal routes toward Cubao/Ortigas and southern Quezon routes linking Lucena to Laguna.</p>
+                    <ul>
+                        <li><strong>Key Hubs:</strong> Robinsons Antipolo Terminal, Lucena Grand Central Terminal, Turbina/Calamba.</li>
+                        <li><strong>Main Rides:</strong> Provincial Bus, UV Express, Traditional &amp; Modern Jeepneys.</li>
+                        <li><strong>Est. Travel Time:</strong> 1 hr (Antipolo&ndash;Cubao) / 2 hrs to 2 hrs 45 mins (Lucena&ndash;Calamba).</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- FARE MATRIX TABLE -->
+        <section class="guide-section" id="fare-matrix">
+            <div class="section-heading">
+                <span class="section-label">ROUTES &amp; FARES</span>
+                <h2>Standard <span>Fare Matrix</span></h2>
+                <p>Reference base fares and per-kilometer rates based on LTFRB guidelines and typical regional terminal rates.</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="fare-table">
+                    <thead>
+                        <tr>
+                            <th>Vehicle Type</th>
+                            <th>Base Distance</th>
+                            <th>Regular Base Fare</th>
+                            <th>20% Discounted Base (Student / Senior / PWD)</th>
+                            <th>Succeeding Kilometer / Sample Route Estimate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Traditional Jeepney</strong></td>
+                            <td>First 4 km</td>
+                            <td>&#8369;13.00</td>
+                            <td>&#8369;10.50</td>
+                            <td>+&#8369;1.80 per extra km (approx. &#8369;20 for 10 km)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Modern Jeepney (Air-Con)</strong></td>
+                            <td>First 4 km</td>
+                            <td>&#8369;15.00</td>
+                            <td>&#8369;12.00</td>
+                            <td>+&#8369;2.20 per extra km (approx. &#8369;28 for 10 km)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Provincial Bus (Ordinary)</strong></td>
+                            <td>First 5 km</td>
+                            <td>&#8369;11.00</td>
+                            <td>&#8369;8.80</td>
+                            <td>+&#8369;1.90 per extra km (Batangas&ndash;Calamba ~&#8369;105&ndash;&#8369;120)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Provincial Bus (Air-Con)</strong></td>
+                            <td>First 5 km</td>
+                            <td>&#8369;15.00</td>
+                            <td>&#8369;12.00</td>
+                            <td>+&#8369;2.25&ndash;&#8369;2.55 per extra km (Batangas&ndash;Calamba ~&#8369;125&ndash;&#8369;150)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>P2P Express Bus</strong></td>
+                            <td>Point-to-Point</td>
+                            <td>&#8369;110.00 &ndash; &#8369;190.00</td>
+                            <td>20% off posted rate</td>
+                            <td>Direct hub-to-hub (e.g., Calamba / Nuvali &harr; Makati)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>UV Express Van</strong></td>
+                            <td>Point-to-Point / Zone</td>
+                            <td>&#8369;35.00 &ndash; &#8369;120.00</td>
+                            <td>20% off posted rate</td>
+                            <td>Calculated per LTFRB distance rate (~&#8369;2.40/km)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tricycle (TODA)</strong></td>
+                            <td>First 1&ndash;2 km (LGU)</td>
+                            <td>&#8369;15.00 &ndash; &#8369;25.00</td>
+                            <td>20% off regular rate</td>
+                            <td>Varies per city/municipal TODA fare matrix; higher for special trips</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="fare-note">Note: Exact fares may change with official LTFRB fuel adjustments or local LGU/TODA ordinances. Always check posted fare matrices inside the vehicle or terminal.</p>
+        </section>
+
+        <!-- COMPUTATION & COMMUTER TIPS -->
+        <section class="guide-section alt-bg">
+            <div class="tips-grid">
+                <div class="tips-box">
+                    <h3>How to Compute Your Fare &amp; Discount</h3>
+                    <ol>
+                        <li>Identify your vehicle type and note the flat fare for the first 4 km (jeepney) or 5 km (bus).</li>
+                        <li>Subtract the base distance from your total trip kilometers to find the extra kilometers.</li>
+                        <li>Multiply the extra kilometers by the per-km rate and add it to the base fare.</li>
+                        <li>If you are a student, senior citizen, or PWD, present a valid ID to avail the <strong>20% discount</strong> under RA No. 11314 and Magna Carta laws.</li>
+                    </ol>
+                </div>
+
+                <div class="tips-box">
+                    <h3>Practical Commuting Tips in CALABARZON</h3>
+                    <ul>
+                        <li>Prepare small bills and coins (&#8369;1, &#8369;5, &#8369;10, &#8369;20, &#8369;50) when boarding jeepneys and tricycles.</li>
+                        <li>Allow extra travel buffer during morning (6:00&ndash;9:00 AM) and evening (4:30&ndash;8:00 PM) rush hours.</li>
+                        <li>Board buses and UV Express vans at designated terminals (e.g., Batangas Grand Terminal, SM Lipa, Crossing Calamba, PITX) for safer and more predictable departures.</li>
+                        <li>Confirm with the driver or conductor whether a route passes via expressway (STAR/SLEX/CAVITEX) or national highway before boarding.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="guide-cta">
+                <div>
+                    <h3>Know an updated route or terminal fare?</h3>
+                    <p>Help keep our CALABARZON public transport guide accurate for fellow commuters.</p>
+                </div>
+                <a class="hero-btn-primary" href="About.html#contact">Suggest a Route Update</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-text">&copy; 2026 Sakay Calabarzon. All rights reserved. | CC 100 Final Project</p>
+        <p class="footer-disclaimer">Fares and travel times are estimates based on LTFRB, DOTr, and LGU guidelines. Always confirm exact fares with the driver, conductor, or LTFRB.</p>
+        <p class="footer-links">
+            <a href="About.html#contact">Contact &amp; Submit a Route</a> |
+            <a href="About.html#credits">Acknowledgements &amp; Credits</a>
+        </p>
+    </footer>
 </body>
 </html>
