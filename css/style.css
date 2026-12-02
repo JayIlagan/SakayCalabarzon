@@ -1,229 +1,374 @@
-/*A way to reset the default margins of the html file*/
-    * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+/* Reset default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* Base layout with sticky-bottom footer (never overlaps content) */
+body {
+    background-color: #fffff5;
+    color: #3a3a3a;
+    font-family: 'GlacialIndifferenceRegular', 'Glacial Indifference', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Header & Navigation */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #fffff5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.45rem 2rem;
+    border-bottom: 3px solid #123c70;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.logo-link {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo {
+    height: 72px;
+    width: auto;
+    display: block;
+}
+
+.nav-lists {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.nav-li {
+    font-family: 'GlacialIndifferenceRegular', 'Glacial Indifference', sans-serif;
+    font-size: 16px;
+    color: #3a3a3a;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-li:hover,
+.nav-li.active {
+    color: #123c70;
+    font-weight: 700;
+    border-bottom-color: #efa82d;
+}
+
+.nav-a {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fffff5;
+    background-color: #123c70;
+    padding: 11px 20px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.nav-a:hover {
+    background-color: #1b4e8c;
+}
+
+/* Home Page Hero */
+.MainContent {
+    padding: 60px 8% 40px;
+    text-align: center;
+}
+
+.logo2x2 {
+    height: 190px;
+    width: auto;
+    display: block;
+    margin: 0 auto 24px;
+}
+
+.content {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    color: #16365e;
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.Title {
+    font-size: clamp(32px, 4.5vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 14px;
+}
+
+.Subtitle {
+    font-family: 'GlacialIndifferenceRegular', 'Glacial Indifference', sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #4a5568;
+    letter-spacing: 0.3px;
+    margin: 0 auto;
+}
+
+.get-started {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+}
+
+.GetStarted {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fffff5;
+    background-color: #123c70;
+    padding: 13px 28px;
+    border-radius: 999px;
+    border: 2px solid #123c70;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.GetStarted:hover {
+    background-color: #1b4e8c;
+    transform: translateY(-2px);
+}
+
+.GetStarted-outline {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #123c70;
+    background-color: #fffff5;
+    padding: 13px 28px;
+    border-radius: 999px;
+    border: 2px solid #123c70;
+    text-decoration: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.GetStarted-outline:hover {
+    background-color: #edf3fa;
+    transform: translateY(-2px);
+}
+
+/* Home Page Overview Cards */
+.home-highlights {
+    padding: 40px 8% 70px;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.highlights-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.highlights-label {
+    display: inline-block;
+    color: #efa82d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.highlights-heading h2 {
+    font-size: 30px;
+    color: #16365e;
+    margin-bottom: 8px;
+}
+
+.highlights-heading p {
+    color: #65758a;
+    font-size: 16px;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.highlight-card {
+    background-color: #ffffff;
+    border: 1px solid #dce5f2;
+    border-top: 4px solid #123c70;
+    border-radius: 12px;
+    padding: 28px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.highlight-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(18, 60, 112, 0.08);
+}
+
+.highlight-icon {
+    height: 68px;
+    width: auto;
+    margin-bottom: 16px;
+    object-fit: contain;
+}
+
+.highlight-card h3 {
+    font-size: 20px;
+    color: #123c70;
+    margin-bottom: 10px;
+}
+
+.highlight-card p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #556478;
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+.highlight-link {
+    font-weight: 700;
+    font-size: 15px;
+    color: #123c70;
+    text-decoration: none;
+    border-bottom: 2px solid #efa82d;
+    padding-bottom: 2px;
+}
+
+.highlight-link:hover {
+    color: #efa82d;
+}
+
+/* FAQ Page Styles */
+.faq-main {
+    padding: 60px 8% 70px;
+    max-width: 960px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.faq-intro {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.faq-intro h1 {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    color: #16365e;
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 10px;
+}
+
+.faq-intro p {
+    color: #556478;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+details {
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 2px solid #123c70;
+    overflow: hidden;
+}
+
+summary {
+    font-family: 'GlacialIndifferenceBold', 'Glacial Indifference', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #123c70;
+    padding: 18px 24px;
+    cursor: pointer;
+    list-style-position: inside;
+}
+
+summary:hover {
+    background-color: #f4f7fb;
+}
+
+details p {
+    font-family: 'GlacialIndifferenceRegular', 'Glacial Indifference', sans-serif;
+    color: #3a3a3a;
+    font-size: 16px;
+    line-height: 1.7;
+    padding: 0 24px 20px;
+}
+
+details a {
+    color: #123c70;
+    font-weight: 700;
+}
+
+/* Site Footer */
+.site-footer {
+    background-color: #123c70;
+    color: #fffff5;
+    text-align: center;
+    padding: 20px 8%;
+    width: 100%;
+    margin-top: auto;
+}
+
+.footer-text {
+    color: #fffff5;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.footer-disclaimer {
+    color: #d4e1f0;
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.footer-links {
+    font-size: 13px;
+    color: #efa82d;
+}
+
+.footer-links a {
+    color: #f5b83d;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 820px) {
+    .highlights-grid {
+        grid-template-columns: 1fr;
     }
 
-/*body is the main container for all visible content on a webpage*/
-    body {
-        background-color: #fffff5;
-        align-items: center;
-/*Aligns everything to be centered horizontally*/
-        justify-content: center;
-    }
-
-/*Main container for the header*/
     header {
-/*Allows the header to be in the viewport even if you scrolled down*/
-      position: sticky;
-/*Allows the header to be flushed on the top part of the viewport*/
-      top: 0;
-/*controls the vertical stacking order of positioned elements along the Z-axis*/
-/*Similar to the layer priority in Canva*/
-      z-index: 100;
-      background-color: #fffff5;
-      display: flex;
-/* Pushes first and last items to opposite edges with equal spacing between remaining items */
-      justify-content: space-between;
-      align-items: center;
-      padding: 0.25rem 1.5rem;
-/*Adds a line across the whole header*/
-      border-bottom: 3px solid #123c70;
-      flex-wrap: wrap;
+        padding: 0.65rem 1.25rem;
     }
-
-/*Text logo on the header*/
-    .logo { 
-        height: 85px;
-        width: auto;
-        
-    }
-      
-/*Logo in the main Page*/
-    .logo2x2 {
-        height: 200px;
-        width: auto;
-/*Forces the element onto its own line and expands it to fill the full container width */
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-        margin-top: 125px;
-    }
-      
-/*Main container for title and subtitle*/
-    .content{
-        font-family: 'GlacialIndifferenceBold', sans-serif;
-        color: #3a3a3a;
-    }
-      
-/*Main Title */
-    .Title {
-        font-size: 48px;
-        font-weight: 700;
-        text-align: center;
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-    }
-
-/* Text for the main page*/
-    .Subtitle {
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-        font-size: 22px;
-        text-align: center;
-/*Adds space on top of the text*/  
-        margin-top: 10px;
-/* Adds space between the letters*/
-        letter-spacing: 0.5px;
-    }
-      
-/*Arranges the lists to be centered inside the header*/
-    .nav-lists {
-/* Places items in a horizontal row */
-        display: flex;
-/*Aligns the lists to be centered vertically*/
-        align-items: center;
-/*list-style-type: none; Removes the • infront of the text*/
-        list-style-type: none;
-/*gap: puts a gap between each lists by 24px*/
-        gap: 24px;
-    }
-      
-/*nav-li, hyperlinks*/
-    .nav-li { 
-/*font-family, allows fonts either imported or built in to be used*/
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-/*font-size, allows to manipulate the size of the font*/
-        font-size: 16px;
-/*color, allows us to use different colors*/
-        color: #3a3a3a;
-    }
-      
-/*nav-a, hyperlink that looks like a button*/
-    .nav-a {
-        font-family: 'GlacialIndifferenceBold', sans-serif;
-        font-size: 16px;
-        font-weight: 700;
-        color:#fffff5;
-        background-color: #123c70;
-        gap: 24px;
-        padding: 12.5px;
-        border-radius: 999px;
-    }
-
-/*A container surrounding GetStarted*/
-    .get-started {
-        display: flex;
-        justify-content: center;
-        margin-top: 40px;
-    }
-
-/*Button looking hyperlink that redirects it to "RouteMap.html*/
-    .GetStarted {
-        font-family: 'GlacialIndifferenceBold', sans-serif;
-        font-size: 25px;
-/*Adjusts the thickness of font*/
-        font-weight: 700;
-        color:#123c70;
-        background-color: #fffff5;
-        gap: 24px;
-        padding: 12.5px;
-/* To get the rounded look of the button*/
-        border-radius: 999px;
-        border: 2px solid #123c70;
-/*Removes the hyperlink design on the text*/
-        text-decoration: none;
-    }       
-
-/*Design for the FAQ*/
-    details {
-        border-radius: 3.5px;
-        border:2px solid #123c70;
-        margin-bottom: 15px;
-        width: 70%;
-        margin-left: 15%;
-        margin-right: 15%
-    }
-/*Text inside the Detail*/
-    summary{
-        font-family: 'GlacialIndifferenceBold', sans-serif;
-        font-size: 25px;
-/*Adjusts the thickness of font*/
-        font-weight: 700;
-        color:#123c70;
-        padding: 20px;
-        margin-left: 5%;
-        margin-right: 5%;
-    }
-
-/*Text inside of the question*/
-    p{
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-        color: #3a3a3a;
-        margin-bottom: 25px;
-        margin-left: 5%;
-        margin-right: 5%;
-    }
-
-    article{
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-        color: #3a3a3a;
-        font-size: 30px;
-        font-weight: 700;
-        text-align: center;
-        display: block;
-        margin-left: auto;
-        margin-right: auto;
-        margin-bottom: 50px;
-        margin-top: 125px;
-    }
-
-    .subsub{
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-        color: #123c70;
-        font-size: 30px;
-        font-weight: 900;
-        text-align: center;
-        display: flex;
-        justify-content: flex-start;
-        margin-left: 10%;
-        margin-right: 10%;
-        margin-bottom: 5px;
-    }
-
-    .subbox{
-        font-family: 'GlacialIndifferenceRegular', sans-serif;
-        color: #3a3a3a;
-        font-size: 30px;
-        border-radius: 3.5px;
-        border:2px solid #123c70;
-        margin-bottom: 15px;
-        width: 70%;
-        margin-left: 10%;
-        margin-right: 10%;
-        margin-top: 20px;
-        padding: 30px;
-    }
-
-    /*Design for the footer text*/
-    .footer-text{
-/*Changes the background-color of the footer container*/
-        background-color: #123c70;
-/*Changes the font color of the text*/
-        color: #fffff5;
-/*Horizontally centers inline content (text, spans, images) inside this container */
-        text-align: center;
-/*Adds breathing room inside the element, between the content and the border */
-        padding: 10px;
-/*Keeps the footer pinned on the bottom even if you scroll*/
-        position: fixed;
-/*Flush with the bottom edge*/
-        bottom: 0;
-        right: 0;
-        left: 0;
-        z-index: 90;
-        margin: 0;
-/* Spans the footer bar cleanly from the left edge to the right edge of the screen */
-        width: 100%;
-    }
+}
